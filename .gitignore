@@ -1,0 +1,485 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Production environment files
+.env.production
+config/production.json
+
+# React build output
+build/
+dist/
+
+# Next.js build output
+.next/
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary folders
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Machine Learning Models
+*.pkl
+*.h5
+*.model
+*.joblib
+models/
+checkpoints/
+trained_models/
+ml_artifacts/
+
+# Data files
+data/
+datasets/
+*.csv
+*.json
+*.parquet
+*.xlsx
+*.tsv
+!config/*.json
+!schemas/*.json
+!package*.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.rdb
+
+# Uploads and media
+uploads/
+media/
+static/media/
+public/uploads/
+assets/uploads/
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+ssl/
+certs/
+certificates/
+
+# Docker
+.dockerignore
+Dockerfile.prod
+docker-compose.prod.yml
+docker-compose.override.yml
+
+# Testing
+test-results/
+coverage/
+screenshots/
+videos/
+.nyc_output/
+junit.xml
+coverage.xml
+
+# Documentation
+docs/_build/
+site/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Local development
+.local/
+local/
+development/
+
+# Cache directories
+.cache/
+cache/
+
+# Storybook build outputs
+storybook-static/
+
+# Temporary files created by editors
+*.tmp
+*.temp
+
+# Sass
+.sass-cache/
+*.css.map
+
+# ESLint
+.eslintcache
+
+# Stylelint
+.stylelintcache
+
+# Optional analytics files
+analytics/
+
+# Monitoring and profiling
+profiling/
+*.prof
+
+# Sentry
+.sentryclirc
+
+# Webpack
+webpack-stats.json
+
+# Bundle analyzer
+bundle-analyzer-report.html
+
+# PWA
+sw.js
+workbox-*.js
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Auto-generated files
+generated/
+auto-generated/
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Kubernetes
+*.kubeconfig
+
+# Helm
+charts/*/charts/
+charts/*/requirements.lock
+
+# Local configuration overrides
+config/local.json
+config/local.yaml
+config/local.yml
+
+# Security files
+secrets/
+*.secret
+*.private
+
+# Backup directories
+backups/
+backup/
+
+# Migration files (keeping the structure but not data)
+migrations/data/
+seeds/generated/
+
+# Lock files (uncomment if you want to ignore them)
+# package-lock.json
+# yarn.lock
+
+# Service worker
+sw.js
+service-worker.js
+
+# Webpack bundle analysis
+webpack-bundle-analyzer-report.html
+
+# Performance profiling
+*.cpuprofile
+
+# VS Code settings (optional - remove if you want to share settings)
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Brackets
+.brackets.json
+
+# Mac specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux specific
+*~
+.directory
+
+# Application specific
+quality-assessment-platform.log
+app.log
+error.log
+combined.log
+
+# Monitoring
+newrelic_agent.log
+newrelic.log
+
+# PM2
+.pm2/
+
+# Redis dump
+dump.rdb
+
+# MongoDB dump
+mongodump/
+
+# Elasticsearch
+elasticsearch/data/
+
+# Local overrides and customizations
+local_overrides/
+customizations/
+
+# User uploaded content
+user_uploads/
+user_media/
+
+# Generated API documentation
+api-docs/
+swagger-output.json
+
+# Generated sitemap
+sitemap.xml
+sitemap.xml.gz
+
+# Generated robots.txt
+robots.txt
+
+# GraphQL schema
+schema.graphql
+
+# Generated types
+types/generated/
+
+# Webpack stats
+webpack-stats-*.json
+
+# Bundle reports
+bundle-report.html
+
+# Chrome DevTools
+.chrome/
+
+# Firefox DevTools
+.firefox/
+
+# Application logs
+access.log
+error.log
+application.log
+
+# Quality Assessment Platform Specific
+quality_metrics_cache/
+assessment_reports/
+ai_model_cache/
+exported_data/
+temporary_uploads/
+session_data/
+quality_scores.json
+performance_metrics.json
+
+# Development tools
+.devcontainer/
+.gitpod.yml
+.replit
+.vscode-test/
+
+# Ignore all config files except templates
+config/*
+!config/default.json
+!config/development.json.example
+!config/production.json.example
+!config/test.json
+
+# Ignore environment specific files
+.env.*
+!.env.example
+!.env.template
+
+# Ignore all certificate files
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Ignore generated documentation
+/docs/build/
+/docs/dist/
+
+# Ignore test artifacts
+test_artifacts/
+test_reports/
+coverage_reports/
+
+# Ignore benchmarking results
+benchmark_results/
+performance_logs/
